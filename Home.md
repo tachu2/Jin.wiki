@@ -1,1 +1,1 @@
-Welcome to the ReversalGuard wiki!
+Welcome to the Jin wiki!
