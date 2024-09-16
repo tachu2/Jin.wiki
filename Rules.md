@@ -3,5 +3,5 @@
 ```
 例) 
 issue10-dev-make_frondend_containar
-issue10-fix-wallet_connection_bug
+issue24-fix-wallet_connection_bug
 ```
