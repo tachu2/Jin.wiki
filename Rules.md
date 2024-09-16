@@ -3,6 +3,6 @@
   - branchはissueとひもづける
 ```
 例) 
-issue10-dev-make_frondend_containar
+issue10-dev-make_frontend_containar
 issue24-fix-wallet_connection_bug
 ```
